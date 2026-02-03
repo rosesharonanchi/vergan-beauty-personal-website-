@@ -14,6 +14,38 @@
   --primary-background-color: #f0e9e9;
 }
 
+.whatsapp-container {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  z-index: 1000; }
+
+
+.whatsapp-chat-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px; 
+ background-color: #128C7E;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 50px; 
+  text-decoration: none;
+  font-weight: 600;
+  font-family: Arial, sans-serif;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+
+.whatsapp-chat-btn:hover {
+ 
+  transform: scale(1.05);
+}
+.whatsapp-chat-btn img {
+  width: 25px;
+  height: 25px;
+}
+
 body {
   background: var(--primary-background-color);
   font-family: "Times New Roman", Times, serif;
